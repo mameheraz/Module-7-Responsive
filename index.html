@@ -19,21 +19,36 @@
             border-radius: 5px;
             display: grid;
             grid-template-columns: repeat(7, 1fr);
+            grid-template-rows: 30px repeat(5, 50px);
             /* background-image: url(./24264.jpg); */
             background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
                       url(./24264.jpg);
             background-position: center;
             background-size: cover;
             text-align: center;
+            gap: 10px;
         }
         .calendar .date{
+            color: black;
             font-size: 25px;
-            color: white;
+            background-color: gainsboro;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            border-radius: 5px;
+            align-items: center;
         }
-        .calendar .day{
+            .calendar .day{
             color: white;
             font-size: 25px;
-        }
+            background-color: goldenrod;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            border-radius: 5px;
+            align-items: center;
+            }
+
         h1{
             text-align: center;
         }
