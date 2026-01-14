@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice to control image</title>
+
+    <style>
+        .container{
+            display: flex;
+        }
+        .container .div{
+            width: 50%;
+            
+        }
+        .container img{
+            width: 100%;
+        }
+
+        @media screen and (max-width:576px) {
+            .container{
+                flex-direction: column;
+            }
+            .container .div{
+            width: 100%;
+        }
+        }
+    </style>
+</head>
+<body>
+  <div class="container">
+    <div class="div">
+        <img src="./24264.jpg" alt="">
+    </div>
+    <div class="div">
+        <img src="./login.jpg" alt="">
+    </div>
+  </div>  
+</body>
+</html>

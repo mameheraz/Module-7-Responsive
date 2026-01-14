@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice-1 module 7</title>
+
+    <style>
+        .section {
+            display: flex;
+            justify-content: center;
+        }
+
+        .content {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            max-width: 1140px;
+            border: 3px solid black;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .left {
+            width: 100px;
+            height: 500px;
+            padding: 30px;
+            background-color: #d2d2d2;
+            border-radius: 10px;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            font-size: 25px;
+        }
+
+        .right {
+            width: 500px;
+            height: 500px;
+            padding:30px;
+            background-color: #f4f4db;
+            border-radius: 10px;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            font-size: 25px;
+        }
+
+        @media screen and (max-width:576px) {
+            .content {
+                flex-direction: column;
+            }
+            .left{
+                width: 300px;
+            }
+            .right{
+                width: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="section">
+        <div class="content">
+            <div class="left">left</div>
+            <div class="right">Right</div>
+        </div>
+    </div>
+</body>
+
+</html>

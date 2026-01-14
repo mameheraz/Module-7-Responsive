@@ -22,6 +22,26 @@
             text-align: center;
             border-radius: 5px;
         }
+        nav ul{
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            }
+
+        nav ul li{
+            list-style-type: none;
+            color: white;
+            background-color: rgb(6, 10, 241);
+            padding: 5px 10px;
+            border-radius: 50px;
+            }
+
+
         /* smaller device */
         @media screen and (max-width:576px){
            .container{
@@ -33,13 +53,23 @@
         @media screen and (min-width: 576px) and (max-width: 992px)
          {
             .container{
-                grid-template-columns: repeat(2, 1fr)
+                grid-template-columns: repeat(2, 1fr);
+                
             }
         }
-        
     </style>
 </head>
 <body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Calendar</a></li>
+            <li><a href="responsive.html">Responsive Idea-1</a></li>
+            <li><a href="responsive-3.html">Responsive Idea-2</a></li>
+            <li><a href="form.html">Form with Grid</a></li>
+            
+            
+        </ul>
+    </nav>
     <div class="container">
         <div class="food">
             <img src="./24264.jpg" alt="">

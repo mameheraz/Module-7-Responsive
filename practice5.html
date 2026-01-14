@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .section {
+            display: flex;
+            justify-content: center;
+            gap: 0px;
+        }
+
+        .Flex-box {}
+
+        .container1 {
+            display: flex;
+            max-width: 1140px;
+            margin: 0;
+            padding: 0;
+
+        }
+
+        .container2 {
+            display: flex;
+            max-width: 1140px;
+            flex-direction: row-reverse;
+            margin: 0;
+            padding: 0;
+        }
+
+        .image {
+            width: 50%;
+            padding: 0;
+        }
+
+        .content1 {
+            width: 50%;
+            padding: 0;
+        }
+
+        .content2 {
+            width: 50%;
+            padding: 0;
+        }
+
+        .image img {
+            width: 570px;
+        }
+
+        .content1 {
+            padding-left: 40px;
+        }
+
+        .content2 {
+            padding-right: 40px;
+        }
+
+        @media screen and (max-width:576px) {
+
+            .container1 {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .container2 {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .image {
+                width: 100%;
+            }
+
+            .content1 {
+                width: 100%;
+            }
+
+            .content2 {
+                width: 100%;
+                padding: 0;
+            }
+
+            .image img {
+                width: 100%;
+            }
+
+            .content1 {
+                padding-left: 10px;
+            }
+
+            .content2 {
+                padding-right: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="section">
+        <div class="Flex-box">
+            <div class="container1">
+                <div class="image">
+                    <img src="./sunset.jpg" alt="">
+                </div>
+                <div class="content1">
+                    <h3>This is the title</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Placeat aspernatur, ipsum nihil ea
+                        dolorum excepturi repellendus eos praesentium quos necessitatibus modi aliquam ullam ducimus
+                        magni in eveniet optio illo nisi possimus enim? Minus veritatis accusantium accusamus,
+                        repudiandae id numquam consectetur, sequi ratione sint repellendus, reiciendis quas
+                        voluptatibus! Illo aspernatur ad libero cum sequi, dolorum officia repellat natus similique hic
+                        suscipit saepe officiis eligendi voluptates mollitia quisquam dolorem corporis, omnis dolore
+                        <br><br>
+                        repellat nisi exercitationem possimus quaerat? Minus numquam enim accusamus eius ducimus quae
+                        sequi nisi officia architecto, magni facilis inventore iusto dolores fugit obcaecati ipsa
+                        cupiditate deserunt natus rem aliquid! Eius obcaecati sint consequuntur? Beatae dolores tempore
+                        nisi neque, eaque officiis animi nulla voluptatibus velit excepturi aspernatur tempora
+                        voluptates numquam eos est! Iure consequuntur delectus modi, possimus, neque rem asperiores
+                        velit, eveniet enim laboriosam iste voluptates nobis. Totam enim illo quis. Sed
+                    </p>
+                </div>
+            </div>
+            <div class="container2">
+                <div class="image">
+                    <img src="./sunset.jpg" alt="">
+                </div>
+                <div class="content2">
+                    <h3>This is the title</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Placeat aspernatur, ipsum nihil ea
+                        dolorum excepturi repellendus eos praesentium quos necessitatibus modi aliquam ullam ducimus
+                        magni in eveniet optio illo nisi possimus enim? Minus veritatis accusantium accusamus,
+                        repudiandae id numquam consectetur, sequi ratione sint repellendus, reiciendis quas
+                        voluptatibus! Illo aspernatur ad libero cum sequi, dolorum officia repellat natus similique hic
+                        suscipit saepe officiis eligendi voluptates mollitia quisquam dolorem corporis, omnis dolore
+                        <br><br>
+                        repellat nisi exercitationem possimus quaerat? Minus numquam enim accusamus eius ducimus quae
+                        sequi nisi officia architecto, magni facilis inventore iusto dolores fugit obcaecati ipsa
+                        cupiditate deserunt natus rem aliquid! Eius obcaecati sint consequuntur? Beatae dolores tempore
+                        nisi neque, eaque officiis animi nulla voluptatibus velit excepturi aspernatur tempora
+                        voluptates numquam eos est! Iure consequuntur delectus modi, possimus, neque rem asperiores
+                        velit, eveniet enim laboriosam iste voluptates nobis. Totam enim illo quis. Sed
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

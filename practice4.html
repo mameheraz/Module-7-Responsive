@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .section {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 1140px;
+            display: flex;
+        }
+
+        .container img {
+            width: 500px;
+            height: 100%;
+        }
+
+        .text-container {
+            border: 1px solid gray;
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: greenyellow;
+            border-radius: 5px;
+            border: none;
+        }
+
+        @media screen and (max-width:576px) {
+            .container {
+                flex-direction: column;
+
+            }
+            .container img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="section">
+        <div class="container">
+            <div class="image">
+                <img src="./yummy-food.jpg" alt="">
+            </div>
+            <div class="text-container">
+                <h3>Title Will be Here</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium, debitis esse at itaque
+                    reprehenderit rem, ipsam magnam perferendis quidem, tempora reiciendis ullam ipsa ipsum officia!</p>
+                <button>Read More</button>
+            </div>
+        </div>
+        <div class="container">
+            <div class="image">
+                <img src="./yummy-food.jpg" alt="">
+            </div>
+            <div class="text-container">
+                <h3>Title Will be Here</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium, debitis esse at itaque
+                    reprehenderit rem, ipsam magnam perferendis quidem, tempora reiciendis ullam ipsa ipsum officia!</p>
+                <button>Read More</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
